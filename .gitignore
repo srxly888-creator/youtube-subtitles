@@ -1,0 +1,15 @@
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 忽略字幕文件（可选择性提交）
+# subtitles/
+
+# 忽略分析结果（可选择性提交）
+# analysis/
+
+# 忽略临时文件
+*.tmp
+*.log
+.DS_Store
